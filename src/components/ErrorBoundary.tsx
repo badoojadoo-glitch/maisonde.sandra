@@ -1,4 +1,5 @@
-import React, { ErrorInfo } from "react";
+import React from "react";
+import type { ErrorInfo } from "react";
 
 interface Props {
     children: React.ReactNode;
